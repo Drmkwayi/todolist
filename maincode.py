@@ -1,6 +1,7 @@
 notes = []
 
 print("Where do we start ?")
+choice = input("Enter your choice: ")
 print ("1. Add notes\n 2. View notes\n 3. Delete notes\n 4. Exit")
 if choice == "1":
     print("You have chosen to add notes.")
